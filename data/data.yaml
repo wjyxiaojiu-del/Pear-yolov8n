@@ -1,0 +1,5 @@
+train: C:/Users/wangjunyi/Desktop/梨子/pear_detector/data/images/train
+val: C:/Users/wangjunyi/Desktop/梨子/pear_detector/data/images/val
+test: C:/Users/wangjunyi/Desktop/梨子/pear_detector/data/images/test
+nc: 1
+names: ['pear']
